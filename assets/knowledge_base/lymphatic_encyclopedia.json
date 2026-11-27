@@ -1,0 +1,32 @@
+[
+  {
+    "id": "lymph_01",
+    "title": "Lymphatic System Anatomy & Fluid Exchange",
+    "sourceName": "Medical Encyclopedia",
+    "content": "The human lymphatic system is an extensive network of vessels, lymph nodes, and lymphoid organs. It filters interstitial fluid collected from tissue spaces and returns roughly 3 liters of excess fluid to blood circulation daily. Lymphatic capillaries contain overlapping endothelial cells that act as micro-valves, opening under fluid pressure and snapping shut to prevent backflow."
+  },
+  {
+    "id": "lymph_02",
+    "title": "Valves & Propulsive Mechanisms",
+    "sourceName": "Cardiovascular & Lymphatic Physiology",
+    "content": "Larger collecting lymphatic vessels contain internal semi-lunar valves spaced closely along their length, giving them a beaded appearance. These one-way valves physically block backward fluid movement. Lymph flow is propelled by skeletal muscle contraction, arterial pulsations, and respiratory chest movements."
+  },
+  {
+    "id": "lymph_03",
+    "title": "Lymphoid Organs & Immune Surveillance",
+    "sourceName": "Immunology Guide",
+    "content": "Primary lymphoid organs (bone marrow and thymus) are sites of lymphocyte generation and maturation. Secondary lymphoid organs (lymph nodes, spleen, and mucosa-associated lymphoid tissue / MALT) filter foreign antigens, present pathogens to T and B lymphocytes, and launch systemic immune responses."
+  },
+  {
+    "id": "lymph_04",
+    "title": "Lipid Transport via Intestinal Lacteals",
+    "sourceName": "Gastrointestinal Physiology",
+    "content": "Specialized lymphatic capillaries in the small intestine, called lacteals, absorb dietary fats and fat-soluble vitamins (A, D, E, K). They transport these lipids in the form of a milky fluid called chyle, bypassing direct liver first-pass metabolism."
+  },
+  {
+    "id": "lymph_05",
+    "title": "Lymphedema Pathophysiology & Diagnosis",
+    "sourceName": "Lymphatic Disease Clinical Manual",
+    "content": "Lymphedema occurs when lymphatic drainage is impaired, causing protein-rich interstitial fluid accumulation and swelling in limbs. Diagnostic techniques include physical staging (ISL Stages 0-III), lymphoscintigraphy, indocyanine green (ICG) lymphography, ultra-high frequency ultrasound, and magnetic resonance lymphangiography (MRL)."
+  }
+]
